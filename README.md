@@ -2,6 +2,7 @@
 
 [![Lean 4](https://img.shields.io/badge/Lean-4.36.0_(Init--only)-blue)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![unsolved-science PR](https://img.shields.io/badge/unsolved--science-PR_%234849-purple)](https://github.com/Okidoki9903/unsolved-science/pull/4849)
 
 Standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports, zero custom axioms) complete resolution of **Open Problem 1** (Section 2, p. 11) and **Open Problem 2** (Section 3, p. 20) from Shashank Kanade, Kağan Kurşungöz, and Matthew Russell, *An open problem of Corteel, Lovejoy, and Mallet* (Springer Proc. Math. Stat. 221, 2017, pp. 343–370; `FORM-21946`).
 
