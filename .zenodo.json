@@ -1,0 +1,16 @@
+{
+  "title": "Exact Formal Power Series Resolution of Kanade–Kurşungöz–Russell (2017) Open Problems in Lean 4",
+  "description": "Standalone pure Lean 4 (v4.36.0, Init-only, zero external imports, zero custom axioms) complete resolution of Open Problem 1 (Section 2, p. 11) and Open Problem 2 (Section 3, p. 20) from Shashank Kanade, Kağan Kurşungöz, and Matthew Russell, An open problem of Corteel, Lovejoy, and Mallet (Springer Proc. Math. Stat. 221, 2017, pp. 343–370; FORM-21946).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ]
+}
